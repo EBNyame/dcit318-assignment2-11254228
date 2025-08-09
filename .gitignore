@@ -1,0 +1,21 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio folders
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Temporary files
+*.tmp
+*.log
+*.vspscc
+*_i.c
+*_p.c
+*.cachefile
+
